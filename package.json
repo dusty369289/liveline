@@ -35,9 +35,9 @@
     "yaml": "2.9.1"
   },
   "dependencies": {
-    "@capacitor/android": "8.6.0",
+    "@capacitor/android": "8.6.2",
     "@capacitor/app": "8.1.2",
-    "@capacitor/core": "8.6.0",
+    "@capacitor/core": "8.6.2",
     "@capacitor/preferences": "8.0.1"
   }
 }
